@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Amma's General Store AI",
+    "slug": "ammas-general-store-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "backgroundColor": "#FFF6E5",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "android": {
+      "package": "com.ammastore.ai",
+      "permissions": ["android.permission.RECORD_AUDIO", "android.permission.MODIFY_AUDIO_SETTINGS", "android.permission.INTERNET"],
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-dev-client",
+      ["@config-plugins/react-native-webrtc", { "microphonePermission": "Amma's Store needs the microphone so you can talk to the assistant." }]
+    ]
+  }
+}
