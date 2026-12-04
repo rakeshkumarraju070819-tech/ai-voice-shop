@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Amma's General Store AI",
-    "slug": "ammas-general-store-ai",
+    "slug": "-ammas-general-store-ai",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
@@ -20,6 +20,12 @@
       "expo-secure-store",
       "expo-dev-client",
       ["@config-plugins/react-native-webrtc", { "microphonePermission": "Amma's Store needs the microphone so you can talk to the assistant." }]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e8b086c6-bccf-4f58-972c-e944b89092d1"
+      }
+    },
+    "owner": "rakesh403s-team"
   }
 }
